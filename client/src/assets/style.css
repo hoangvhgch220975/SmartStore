@@ -1,0 +1,74 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Typography */
+h1 {
+  color: #333;
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 1rem;
+}
+
+/* Navbar Styles */
+.navbar {
+  background-color: #333;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0.5rem;
+}
+
+/* Make layout responsive */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Responsive design */
+@media screen and (max-width: 1024px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+  .navbar {
+    padding: 1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    background-color: #444;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+  .navbar {
+    padding: 0.5rem 1rem;
+  }
+}
